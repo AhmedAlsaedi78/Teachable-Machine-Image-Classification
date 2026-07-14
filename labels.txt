@@ -1,0 +1,3 @@
+0 Apple
+1 orange
+2 Pineapple
